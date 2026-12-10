@@ -9,8 +9,8 @@ services:
     work-base:
         image: autoupgrade-env-work-base:${PRESTASHOP_WORK_BASE_VERSION}
         build:
-            dockerfile: ../.docker/Dockerfile
-            context: .
+            dockerfile: Dockerfile
+            context: ../.docker
             args:
                 - VERSION=${PRESTASHOP_WORK_BASE_VERSION}
                 - NODE_VERSION=${NODE_VERSION}
